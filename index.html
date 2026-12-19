@@ -1,76 +1,1071 @@
+
+
 <!DOCTYPE html>
+
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Le Temple du Grand Moi Intérieur</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 30px 20px;
-      background: #101426;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    h1 {
-      color: #e6bd70;
-      margin-top: 60px;
-    }
-    h2 {
-      color: #d5aa59;
-    }
-    p {
-      line-height: 1.8;
-      font-size: 17px;
-    }
-    button {
-      background: #d5aa59;
-      color: #101426;
-      border: none;
-      padding: 16px 25px;
-      border-radius: 30px;
-      font-size: 17px;
-      font-weight: bold;
-      margin-top: 25px;
-    }
-    .fondateur {
-      margin-top: 60px;
-      color: #e6bd70;  
-    }
-  </style>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<meta name="theme-color" content="#090710">
+
+<meta name="description" content="Le Temple du Grand Moi Intérieur : méditation, éveil intérieur et enseignements ésotériques.">
+
+<title>Le Temple du Grand Moi Intérieur</title>
+
+<style>
+
+:root {
+
+  --bg:#090710;
+
+  --panel:#151020;
+
+  --gold:#d8b66a;
+
+  --light:#f2e8d5;
+
+  --muted:#b5a9bf;
+
+  --purple:#8d64b5;
+
+}
+
+* {box-sizing:border-box}
+
+html {scroll-behavior:smooth}
+
+body {
+
+  margin:0;
+
+  background:var(--bg);
+
+  color:var(--light);
+
+  font-family:Georgia,serif;
+
+  line-height:1.7;
+
+}
+
+header {
+
+  text-align:center;
+
+  padding:65px 20px 45px;
+
+  background:
+
+  radial-gradient(ellipse at center,#38234c 0%,#171020 48%,#090710 100%);
+
+  border-bottom:1px solid #70532d;
+
+}
+
+.symbol {
+
+  color:var(--gold);
+
+  font-size:48px;
+
+  margin-bottom:12px;
+
+}
+
+header h1 {
+
+  color:var(--gold);
+
+  font-size:clamp(30px,8vw,48px);
+
+  line-height:1.2;
+
+  margin:10px auto;
+
+  max-width:700px;
+
+}
+
+header p {
+
+  color:#e1d1ed;
+
+  font-style:italic;
+
+  font-size:17px;
+
+}
+
+nav {
+
+  position:sticky;
+
+  top:0;
+
+  z-index:100;
+
+  background:#100c19;
+
+  border-bottom:1px solid #51402c;
+
+  padding:10px;
+
+}
+
+.nav {
+
+  display:flex;
+
+  gap:9px;
+
+  overflow-x:auto;
+
+  max-width:1100px;
+
+  margin:auto;
+
+  scrollbar-width:none;
+
+}
+
+.nav a {
+
+  color:var(--gold);
+
+  text-decoration:none;
+
+  white-space:nowrap;
+
+  padding:8px 13px;
+
+  border:1px solid #4b3a54;
+
+  border-radius:25px;
+
+  font-size:13px;
+
+}
+
+.nav a:hover {
+
+  background:#39244a;
+
+}
+
+main {
+
+  max-width:950px;
+
+  margin:auto;
+
+  padding:20px;
+
+}
+
+section {
+
+  padding:55px 0;
+
+  border-bottom:1px solid #33263e;
+
+  scroll-margin-top:75px;
+
+}
+
+h2 {
+
+  color:var(--gold);
+
+  font-size:30px;
+
+  line-height:1.3;
+
+  margin-bottom:15px;
+
+}
+
+h3 {
+
+  color:#d8b5ef;
+
+  font-size:21px;
+
+}
+
+.intro {
+
+  color:var(--muted);
+
+  font-size:18px;
+
+}
+
+.card {
+
+  background:linear-gradient(145deg,#1b1428,#100d18);
+
+  border:1px solid #5a4268;
+
+  border-radius:16px;
+
+  padding:22px;
+
+  margin:18px 0;
+
+  box-shadow:0 8px 25px #0005;
+
+}
+
+.card p {color:#ded5e6}
+
+.gold {color:var(--gold)}
+
+.quote {
+
+  border-left:3px solid var(--gold);
+
+  padding:15px 20px;
+
+  color:#e4c98e;
+
+  font-style:italic;
+
+  background:#ffffff08;
+
+  margin:25px 0;
+
+}
+
+button {
+
+  background:linear-gradient(135deg,#b38b4b,#e2c77e);
+
+  color:#160e1c;
+
+  border:0;
+
+  border-radius:30px;
+
+  padding:13px 23px;
+
+  font-family:inherit;
+
+  font-size:15px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  margin:5px 0;
+
+}
+
+button:active {transform:scale(.97)}
+
+input,textarea {
+
+  width:100%;
+
+  padding:13px;
+
+  border:1px solid #70577d;
+
+  border-radius:10px;
+
+  background:#100c18;
+
+  color:white;
+
+  font-family:inherit;
+
+  font-size:16px;
+
+  margin:8px 0;
+
+}
+
+footer {
+
+  text-align:center;
+
+  padding:45px 20px;
+
+  color:var(--muted);
+
+  background:#100c18;
+
+}
+
+.hidden {display:none}
+
+.small {
+
+  font-size:13px;
+
+  color:var(--muted);
+
+}
+
+@media(max-width:600px) {
+
+  header {padding:45px 17px 35px}
+
+  main {padding:15px}
+
+  section {padding:38px 0}
+
+  h2 {font-size:26px}
+
+  .card {padding:17px}
+
+}
+
+</style>
+
 </head>
+
 <body>
-<h1>Bienvenue au Temple</h1> 
-  
 
-  <h2>Le Temple du Grand Moi Intérieur</h2>
+<header>
 
-  <p>
-    Un espace consacré à la connaissance de soi,
-    à la sagesse, à la paix intérieure et à l'éveil
-    de la conscience.
-  </p>
+  <div class="symbol">✧ ☽ ✧</div>
 
-  <p>
-    Entre dans un voyage de découverte de ton
-    être profond. Apprends à connaître ta véritable
-    valeur et à développer la lumière qui est en toi.
-  </p>
+  <h1>Le Temple du Grand Moi Intérieur</h1>
 
-  <button onclick="document.getElementById('message').style.display='block'">
-    Entrer dans le Temple
-  </button>
+  <p>Le voyage vers la connaissance de soi commence en toi.</p>
 
-  <p id="message" style="display:none; color:#e6bd70;">
-    Bienvenue dans ton Temple intérieur.
-    Que la sagesse et la paix t'accompagnent !
-  </p>
+  <div class="symbol">𓂀</div>
 
-  <div class="fondateur">
-    <p>Fondateur</p>
-    <h2>Seigneur Ouranos le Grand</h2>
+</header>
+
+<nav>
+
+  <div class="nav">
+
+    <a href="#accueil">Accueil</a>
+
+    <a href="#portes">Le Temple</a>
+
+    <a href="#meditation">Méditation</a>
+
+    <a href="#pentacles">Pentacles</a>
+
+    <a href="#bibliotheque">Bibliothèque</a>
+
+    <a href="#principes">Principes</a>
+
+    <a href="#journal">Mon journal</a>
+
   </div>
 
+</nav>
+
+<main>
+
+<section id="accueil">
+
+  <div class="gold">✧ BIENVENUE, VOYAGEUR DE L'ÂME ✧</div>
+
+  <h2>Bienvenue dans le Temple du Grand Moi Intérieur</h2>
+
+  <p class="intro">
+
+    Un espace consacré à la connaissance de soi, à la méditation,
+
+    aux traditions ésotériques et à la recherche de la sagesse.
+
+  </p>
+
+  <div class="quote">
+
+    « Celui qui apprend à connaître son monde intérieur
+
+    commence à comprendre le monde qui l'entoure. »
+
+  </div>
+
+  <div class="card">
+
+    <h3>La porte de ton éveil</h3>
+
+    <p>
+
+      Le véritable voyage spirituel ne consiste pas à fuir le monde,
+
+      mais à apprendre à le regarder avec conscience.
+
+      Ici, chaque enseignement est une invitation à réfléchir,
+
+      observer et grandir.
+
+    </p>
+
+    <a href="#portes"><button>Entrer dans le Temple ✧</button></a>
+
+  </div>
+
+</section>
+
+<section id="portes">
+
+  <div class="gold">PREMIÈRE ÉTAPE</div>
+
+  <h2>Le Sanctuaire intérieur</h2>
+
+  <p class="intro">Le sanctuaire est avant tout un symbole de ton espace intérieur.</p>
+
+  <div class="card">
+
+    <h3>La connaissance de soi</h3>
+
+    <p>
+
+      Apprendre à reconnaître ses pensées, ses émotions,
+
+      ses habitudes et ses aspirations est une première étape
+
+      vers une vie plus consciente.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Le silence intérieur</h3>
+
+    <p>
+
+      Le silence permet d'observer ce qui se passe en soi
+
+      sans réagir immédiatement à chaque pensée.
+
+      Il ouvre un espace de réflexion et de discernement.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>La discipline spirituelle</h3>
+
+    <p>
+
+      La régularité, la patience, la bienveillance et
+
+      l'honnêteté envers soi-même constituent des fondations
+
+      importantes du développement intérieur.
+
+    </p>
+
+  </div>
+
+</section>
+
+<section id="meditation">
+
+  <div class="gold">DEUXIÈME ÉTAPE</div>
+
+  <h2>Le Sanctuaire de méditation</h2>
+
+  <p class="intro">Prends quelques instants pour revenir à toi-même.</p>
+
+  <div class="card">
+
+    <h3>Méditation de l'éveil intérieur</h3>
+
+    <p>
+
+      Installe-toi confortablement dans un endroit calme.
+
+      Ferme doucement les yeux si tu le souhaites.
+
+    </p>
+
+    <p>
+
+      Inspire lentement. Sens l'air entrer dans tes poumons.
+
+      Expire doucement et relâche les tensions.
+
+    </p>
+
+    <p>
+
+      Imagine une lumière dorée au centre de ton être.
+
+      À chaque respiration, imagine cette lumière devenir
+
+      plus paisible et plus lumineuse.
+
+    </p>
+
+    <p>
+
+      Observe tes pensées sans les combattre.
+
+      Tu n'as rien à prouver, rien à forcer.
+
+    </p>
+
+    <p>
+
+      Répète intérieurement :
+
+      « Je choisis la conscience, la paix et la connaissance. »
+
+    </p>
+
+    <p>Reste quelques instants dans ce calme, puis ouvre doucement les yeux.</p>
+
+    <button onclick="startMeditation()">Commencer 5 minutes</button>
+
+    <button onclick="stopMeditation()">Arrêter</button>
+
+    <h3 id="timer">05:00</h3>
+
+    <p class="small">Un exercice de détente et de concentration.</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Méditation des montagnes sacrées</h3>
+
+    <p>
+
+      Imagine-toi devant les grandes montagnes de l'Himalaya.
+
+      Le vent est doux, le ciel est immense.
+
+      Chaque respiration t'invite à retrouver ton calme.
+
+    </p>
+
+    <p>
+
+      Comme la montagne, apprends à rester stable
+
+      au milieu des changements de la vie.
+
+    </p>
+
+  </div>
+
+</section>
+
+<section id="pentacles">
+
+  <div class="gold">TROISIÈME ÉTAPE</div>
+
+  <h2>La connaissance des Pentacles</h2>
+
+  <p class="intro">
+
+    Étude historique, symbolique et ésotérique des pentacles
+
+    issus notamment de la tradition de la magie planétaire.
+
+  </p>
+
+  <div class="card">
+
+    <h3>Les pentacles de Vénus</h3>
+
+    <p>
+
+      Dans la tradition magique occidentale, Vénus est associée
+
+      à l'amour, l'harmonie, la beauté, l'attraction et
+
+      les relations humaines.
+
+    </p>
+
+    <p><span class="gold">Premier pentacle :</span>
+
+      étude de sa représentation et de ses associations traditionnelles.
+
+    </p>
+
+    <p><span class="gold">Deuxième pentacle :</span>
+
+      étude des symboles, des inscriptions et de leur signification
+
+      dans les textes anciens.
+
+    </p>
+
+    <p><span class="gold">Troisième pentacle :</span>
+
+      étude de sa place dans la tradition planétaire et de ses interprétations.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Les pentacles de Mars</h3>
+
+    <p>
+
+      Mars représente traditionnellement la force, le courage,
+
+      l'action, la volonté et la confrontation aux obstacles.
+
+    </p>
+
+    <p>
+
+      L'étude de ses pentacles permet d'explorer la manière
+
+      dont les traditions anciennes représentaient symboliquement
+
+      ces qualités.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Les pentacles du Soleil</h3>
+
+    <p>
+
+      Le Soleil symbolise la lumière, la vitalité, la conscience,
+
+      la royauté et la connaissance.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Les pentacles de la Lune</h3>
+
+    <p>
+
+      La Lune est associée aux cycles, aux rêves, à l'imagination,
+
+      aux émotions et aux mystères de la nuit.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Les pentacles de Mercure</h3>
+
+    <p>
+
+      Mercure représente traditionnellement l'intelligence,
+
+      la communication, l'apprentissage et la transmission
+
+      des connaissances.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Les pentacles de Jupiter</h3>
+
+    <p>
+
+      Jupiter est associé à la sagesse, à l'expansion,
+
+      à la justice, à la prospérité et à l'autorité.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Les pentacles de Saturne</h3>
+
+    <p>
+
+      Saturne symbolise le temps, la patience, les limites,
+
+      la responsabilité et la discipline.
+
+    </p>
+
+  </div>
+
+  <div class="quote">
+
+    Les correspondances planétaires sont des éléments de traditions
+
+    symboliques et historiques. Elles ne constituent pas des garanties
+
+    de résultats surnaturels.
+
+  </div>
+
+</section>
+
+<section id="bibliotheque">
+
+  <div class="gold">QUATRIÈME ÉTAPE</div>
+
+  <h2>La Grande Bibliothèque ésotérique</h2>
+
+  <p class="intro">Un lieu consacré à l'étude des traditions et des sagesses anciennes.</p>
+
+  <div class="card">
+
+    <h3>Hermétisme</h3>
+
+    <p>
+
+      Découverte des traditions hermétiques, de leur histoire
+
+      et de leur vision symbolique de l'univers et de l'être humain.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Cosmologie Kongo</h3>
+
+    <p>
+
+      Exploration de la pensée traditionnelle Kongo,
+
+      de Nzambi Mpungu, du monde visible et invisible,
+
+      ainsi que des symboles de la création.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>Les traditions égyptiennes</h3>
+
+    <p>
+
+      Étude des symboles de l'Égypte ancienne,
+
+      de Maât, de la connaissance et de la relation
+
+      entre l'être humain et le cosmos.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>La philosophie spirituelle</h3>
+
+    <p>
+
+      Réflexions sur la conscience, la sagesse,
+
+      la connaissance de soi et le sens de l'existence.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>La manifestation et l'intention</h3>
+
+    <p>
+
+      Comprendre le rôle des intentions, de la visualisation,
+
+      de la concentration et des actions concrètes
+
+      dans la réalisation de ses objectifs.
+
+    </p>
+
+  </div>
+
+</section>
+
+<section id="principes">
+
+  <div class="gold">CINQUIÈME ÉTAPE</div>
+
+  <h2>Les sept principes hermétiques</h2>
+
+  <p class="intro">
+
+    Une présentation des principes exposés dans l'ouvrage
+
+    moderne Le Kybalion, inspiré de l'hermétisme.
+
+  </p>
+
+  <div class="card">
+
+    <h3>1. Le principe du mentalisme</h3>
+
+    <p>Le mental est présenté comme une dimension fondamentale de la réalité dans cette philosophie.</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>2. Le principe de correspondance</h3>
+
+    <p>Il explore les analogies entre différents niveaux de compréhension du monde.</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>3. Le principe de vibration</h3>
+
+    <p>Il présente symboliquement le mouvement et le changement comme des caractéristiques de l'existence.</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>4. Le principe de polarité</h3>
+
+    <p>Il étudie les oppositions et les degrés entre deux extrêmes.</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>5. Le principe de rythme</h3>
+
+    <p>Il met en avant les cycles et les alternances dans l'expérience humaine.</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>6. Le principe de cause et effet</h3>
+
+    <p>Il invite à réfléchir aux conséquences de nos choix et de nos actions.</p>
+
+  </div>
+
+  <div class="card">
+
+    <h3>7. Le principe de genre</h3>
+
+    <p>Il présente des principes symboliques complémentaires dans la tradition du Kybalion.</p>
+
+  </div>
+
+</section>
+
+<section id="journal">
+
+  <div class="gold">SIXIÈME ÉTAPE</div>
+
+  <h2>Mon journal intérieur</h2>
+
+  <p class="intro">
+
+    Un espace personnel pour noter tes pensées,
+
+    tes méditations et tes réflexions.
+
+  </p>
+
+  <div class="card">
+
+    <h3>Mes pensées du jour</h3>
+
+    <textarea id="journalText" rows="7"
+
+      placeholder="Écris ici tes réflexions, tes découvertes et tes intentions..."></textarea>
+
+    <button onclick="saveJournal()">Enregistrer mes pensées</button>
+
+    <button onclick="loadJournal()">Relire mon journal</button>
+
+    <p id="journalStatus" class="small"></p>
+
+  </div>
+
+  <p class="small">
+
+    Les notes sont conservées dans le stockage local de ton navigateur.
+
+    Elles ne sont pas synchronisées entre appareils.
+
+  </p>
+
+</section>
+
+<section id="conclusion">
+
+  <h2>Le chemin ne fait que commencer</h2>
+
+  <div class="quote">
+
+    « Le plus grand temple que tu puisses découvrir
+
+    est celui que tu construis par la connaissance,
+
+    la conscience et la sagesse. »
+
+  </div>
+
+  <p class="intro">
+
+    Merci d'avoir franchi les portes du Temple du Grand Moi Intérieur.
+
+    Que chaque connaissance te rapproche davantage
+
+    de la compréhension de toi-même.
+
+  </p>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="symbol">✧ ☽ ✧</div>
+
+  <h3>Le Temple du Grand Moi Intérieur</h3>
+
+  <p>Connaissance • Conscience • Sagesse</p>
+
+  <p class="small">© 2026 — Tous droits réservés</p>
+
+</footer>
+
+<script>
+
+let meditationInterval = null;
+
+let remaining = 300;
+
+function updateTimer() {
+
+  const min = Math.floor(remaining / 60);
+
+  const sec = remaining % 60;
+
+  document.getElementById("timer").textContent =
+
+    String(min).padStart(2,"0") + ":" +
+
+    String(sec).padStart(2,"0");
+
+}
+
+function startMeditation() {
+
+  if (meditationInterval) return;
+
+  if (remaining <= 0) remaining = 300;
+
+  updateTimer();
+
+  meditationInterval = setInterval(() => {
+
+    remaining--;
+
+    updateTimer();
+
+    if (remaining <= 0) {
+
+      stopMeditation();
+
+      alert("Ta méditation est terminée. Prends un instant pour accueillir ce moment.");
+
+    }
+
+  },1000);
+
+}
+
+function stopMeditation() {
+
+  clearInterval(meditationInterval);
+
+  meditationInterval = null;
+
+}
+
+function saveJournal() {
+
+  const text = document.getElementById("journalText").value;
+
+  try {
+
+    localStorage.setItem("templeJournal",text);
+
+    document.getElementById("journalStatus").textContent =
+
+      "Tes pensées ont été enregistrées sur cet appareil.";
+
+  } catch(e) {
+
+    document.getElementById("journalStatus").textContent =
+
+      "Enregistrement impossible dans ce navigateur.";
+
+  }
+
+}
+
+function loadJournal() {
+
+  try {
+
+    const saved = localStorage.getItem("templeJournal");
+
+    if (saved !== null) {
+
+      document.getElementById("journalText").value = saved;
+
+      document.getElementById("journalStatus").textContent =
+
+        "Ton journal a été chargé.";
+
+    } else {
+
+      document.getElementById("journalStatus").textContent =
+
+        "Aucune note enregistrée.";
+
+    }
+
+  } catch(e) {
+
+    document.getElementById("journalStatus").textContent =
+
+      "Lecture impossible dans ce navigateur.";
+
+  }
+
+}
+
+</script>
+
 </body>
+
 </html>
